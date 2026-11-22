@@ -1,0 +1,12 @@
+-- Конфигурация кластера веб-серверов
+(comment
+  Задаем базовый порт и список портов воркеров
+)
+def base_port := 0x1F90;
+def worker_ports := { ?[base_port 0x1 +]. ?[base_port 0x2 +]. ?[base_port 0x3 +] };
+
+{
+  ?[worker_ports].
+  ?[worker_ports len()].
+  { 0x0A. 0x1E }
+}

@@ -1,0 +1,9 @@
+-- Конфигурация слоев нейронной сети
+def input_dim := 0x80;
+def hidden_layers := { ?[input_dim 0x80 +]. 0x40. 0x20 };
+
+{
+  ?[input_dim].
+  ?[hidden_layers].
+  ?[hidden_layers len()]
+}
